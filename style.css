@@ -38,3 +38,14 @@ h2{font-size:clamp(32px,4vw,50px);line-height:1.08;letter-spacing:-.035em;margin
 .qr-box{display:flex;align-items:center;gap:18px;margin-top:34px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:18px;max-width:420px}
 .qr-box img{width:112px;height:112px;flex:none}
 .qr-box p{margin:0;font-size:14px;color:var(--muted);line-height:1.5}.qr-box strong{color:var(--ink)}
+
+/* FAQ, Standort */
+.faq{background:#fff}.faq-list{margin-top:42px;max-width:860px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;padding:18px 40px 18px 0;font-weight:750;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:6px;top:14px;font-size:24px;color:var(--accent);font-weight:400}
+.faq details[open] summary:after{content:"–"}
+.faq details p{margin:0 0 20px;color:var(--muted);font-size:17px;max-width:760px}
+.contact-place{font-weight:600;color:var(--muted)}
+.footer-brand small{color:#91a09d}
